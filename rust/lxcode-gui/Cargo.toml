@@ -1,0 +1,10 @@
+[package]
+name = "lxcode-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Xcode-inspired iced desktop interface for LXcode"
+
+[dependencies]
+lxcode-core = { path = "../lxcode-core" }
+iced = { version = "0.14", default-features = false, features = ["tiny-skia", "x11", "wayland", "advanced", "thread-pool", "crisp"] }

@@ -1,0 +1,8 @@
+[package]
+name = "lxcode-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Xcode project model, language support, and build tooling for LXcode"
+
+[dependencies]

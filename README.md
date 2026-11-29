@@ -4,6 +4,12 @@ LXcode is an independent, open-source, Linux-native IDE for Apple Xcode projects
 
 LXcode is **not affiliated with, endorsed by, or derived from Apple Inc.** Xcode is a trademark of Apple Inc.
 
+> **Rust edition (0.2).** The [`rust/`](rust/README.md) directory contains a from-scratch Rust + [iced](https://iced.rs) rewrite with an Xcode-style workspace and first-class Swift, C, C++, and Rust editing. The C++/Qt implementation described below remains available. Build it with `cd rust && cargo build && cargo run`. Try it on the bundled language showcase:
+>
+> ```sh
+> cd rust && cargo run -p lxcode-gui -- ../samples/LanguageShowcase.xcodeproj
+> ```
+
 ## Current status
 
 Version 0.1.0 is a working first milestone, not a complete clone of Xcode.

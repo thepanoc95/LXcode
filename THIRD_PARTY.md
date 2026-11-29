@@ -32,3 +32,15 @@ LXcode includes or depends on the following components. Each retains its own lic
 ## Apple trademarks
 
 Xcode, macOS, Apple, and related marks are trademarks of Apple Inc. LXcode is an independent project and is not affiliated with or endorsed by Apple. No Apple logos or proprietary assets are included.
+
+## Rust edition (`rust/`)
+
+| Component | Version | License |
+| --- | --- | --- |
+| [iced](https://iced.rs) | 0.14 | MIT |
+| [DejaVu Sans](https://dejavu-fonts.github.io/) | 2.37 | Bitstream Vera / public-domain changes |
+| [JetBrains Mono](https://www.jetbrains.com/lp/mono/) | 2.304 | SIL Open Font License 1.1 |
+
+Fonts are embedded in the GUI binary and their license texts are kept in
+`rust/lxcode-gui/fonts/`. The Rust edition does not include Apple code, assets,
+SDKs, or proprietary frameworks.

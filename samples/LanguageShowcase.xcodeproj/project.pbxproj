@@ -1,0 +1,175 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000000000000000000020 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000010 /* App.swift */; };
+		1A0000000000000000000021 /* Geometry.c in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000011 /* Geometry.c */; };
+		1A0000000000000000000022 /* Renderer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000012 /* Renderer.cpp */; };
+		1A0000000000000000000023 /* Logger.rs in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000013 /* Logger.rs */; };
+		1A0000000000000000000024 /* Geometry.h in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000014 /* Geometry.h */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A0000000000000000000010 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		1A0000000000000000000011 /* Geometry.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = Geometry.c; sourceTree = "<group>"; };
+		1A0000000000000000000012 /* Renderer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Renderer.cpp; sourceTree = "<group>"; };
+		1A0000000000000000000013 /* Logger.rs */ = {isa = PBXFileReference; lastKnownFileType = text; path = Logger.rs; sourceTree = "<group>"; };
+		1A0000000000000000000014 /* Geometry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Geometry.h; sourceTree = "<group>"; };
+		1A0000000000000000000050 /* LanguageShowcase */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = LanguageShowcase; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000031 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000003 /* Sources */,
+				1A0000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000003 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000010 /* App.swift */,
+				1A0000000000000000000011 /* Geometry.c */,
+				1A0000000000000000000014 /* Geometry.h */,
+				1A0000000000000000000012 /* Renderer.cpp */,
+				1A0000000000000000000013 /* Logger.rs */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000050 /* LanguageShowcase */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000040 /* LanguageShowcase */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000000000000000000060 /* Build configuration list for PBXNativeTarget "LanguageShowcase" */;
+			buildPhases = (
+				1A0000000000000000000030 /* Sources */,
+				1A0000000000000000000031 /* Frameworks */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = LanguageShowcase;
+			productName = LanguageShowcase;
+			productReference = 1A0000000000000000000050 /* LanguageShowcase */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 1A0000000000000000000061 /* Build configuration list for PBXProject "LanguageShowcase" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000002;
+			productRefGroup = 1A0000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000040 /* LanguageShowcase */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000030 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000020 /* App.swift in Sources */,
+				1A0000000000000000000021 /* Geometry.c in Sources */,
+				1A0000000000000000000022 /* Renderer.cpp in Sources */,
+				1A0000000000000000000023 /* Logger.rs in Sources */,
+				1A0000000000000000000024 /* Geometry.h in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A0000000000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1A0000000000000000000072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A0000000000000000000060 /* Build configuration list for PBXNativeTarget "LanguageShowcase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000072 /* Debug */,
+				1A0000000000000000000073 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000000000000000000061 /* Build configuration list for PBXProject "LanguageShowcase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000070 /* Debug */,
+				1A0000000000000000000071 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000000000000000000001 /* Project object */;
+}
